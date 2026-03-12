@@ -1,0 +1,137 @@
+/* ------------- reset básico ------------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------------- corpo da página ------------- */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #0052cc 0%, #001f5c 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* ------------- container principal ------------- */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 600px;
+}
+
+/* ------------- título principal ------------- */
+h1 {
+    color: #ffd700;
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.5em;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+/* ------------- formulário ------------- */
+form {
+    background: linear-gradient(135deg, #0066ff 0%, #004db3 100%);
+    padding: 40px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+/* ------------- grupos de formulário ------------- */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+/* ------------- etiquetas ------------- */
+label {
+    color: #ffd700;
+    font-weight: 600;
+    font-size: 1.1em;
+}
+
+/* ------------- campos de entrada ------------- */
+input[type="number"],
+input[type="text"] {
+    padding: 12px 15px;
+    border: 2px solid #ffd700;
+    border-radius: 8px;
+    font-size: 1em;
+    background-color: #f0f8ff;
+    color: #001f5c;
+    transition: all 0.3s ease;
+    width: 100%;
+}
+
+input[type="number"]:focus,
+input[type="text"]:focus {
+    outline: none;
+    border-color: #ffed4e;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+    background-color: #ffffff;
+}
+
+input[type="text"][readonly] {
+    background-color: #e6f2ff;
+    color: #0052cc;
+    font-weight: 600;
+}
+
+/* ------------- botão de submit ------------- */
+input[type="submit"] {
+    padding: 14px;
+    background: linear-gradient(135deg, #ffd700 0%, #ffed4e 100%);
+    color: #001f5c;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1em;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+    width: 50%;
+}
+
+input[type="submit"]:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.5);
+    background: linear-gradient(135deg, #ffed4e 0%, #ffd700 100%);
+}
+
+input[type="submit"]:active {
+    transform: translateY(0);
+}
+
+/* ------------- aviso ------------- */
+.aviso {
+    color: #ffd700;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 1em;
+    max-width: 500px;
+}
+
+/* ------------- footer ------------- */
+footer {
+    color: #ffd700;
+    text-align: center;
+    margin-top: 40px;
+    font-size: 0.9em;
+}
+
+/* ------------- responsividade ------------- */
+@media (max-width: 600px) {
+    /* Ajustes para telas pequenas, se necessário */
+}

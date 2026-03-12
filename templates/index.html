@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+    <title>Gerador de Senha</title>
+</head>
+<body>
+    <div class="container">
+        <h1>Gerador de Senha</h1>
+        <form action="/generate" method="POST">
+            <!-- Campo de comprimento -->
+            <div class="form-group">
+                <label for="length">Comprimento da senha:</label>
+                <input type="number" id="length" name="length" min="1" required>
+            </div>
+            <!-- Botão de gerar -->
+            <div class="form-group">
+                <input type="submit" value="Gerar Senha">
+            </div>
+            <!-- Campo de senha -->
+            <div class="form-group">
+                <label for="password">Senha Gerada:</label>
+                <input type="text" id="password" name="password" value="{{ password }}" readonly>
+            </div>
+        </form>
+        <!-- Aviso de limite -->
+        <p class="aviso">A senha gerada terá no máximo 100 caracteres.</p>
+    </div>
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Gerador de Senha. Todos os direitos reservados.</p>
+        <p>Desenvolvido por Caio Souza.</p>
+    </footer>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
